@@ -3,7 +3,8 @@
 - `site/` : site public bilingue (statique), publié par Netlify à chaque envoi sur `main` (réglages dans `netlify.toml`).
 - `src/` : API Python facultative. Le site n'en dépend pas : son formulaire passe par Netlify Forms.
 
-Le formulaire exige que la détection des formulaires soit activée dans Netlify, puis un redéploiement.
+Deux formulaires distincts, un par langue : `contact` et `contact-en` (noms différents, sinon la page de remerciement s'affiche dans la mauvaise langue).
+Ils exigent que la détection des formulaires soit activée dans Netlify, puis un redéploiement.
 Après le branchement du domaine, redéployer pour mettre à jour l'adresse dans les balises et le plan du site.
 Politique de confidentialité : supprimer de Netlify Forms les demandes de plus de 24 mois.
 
