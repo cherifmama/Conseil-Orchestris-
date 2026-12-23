@@ -342,10 +342,26 @@ details[open] .chev{transform:rotate(180deg)}
   <div style="position:relative;max-width:900px;margin:0 auto;padding:104px 32px 108px;box-sizing:border-box;text-align:center">
     <h2 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(36px,5vw,58px);line-height:1.06;letter-spacing:-0.02em">Discutons de vos opérations</h2>
     <p style="margin:22px auto 0;max-width:560px;font-size:20px;line-height:1.55;color:#D5DCF7">Premier échange exploratoire — 30 minutes, sans frais. Sans engagement, sans jargon.</p>
-    <div style="margin-top:38px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px">
-      <a class="btn-light" href="#" style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;border-radius:999px;background:#FFFFFF;color:#1E2761;text-decoration:none;font-weight:600;font-size:17px">Réserver un échange</a>
-      <a href="#" style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;border-radius:999px;border:1.5px solid #8EA2F5;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:17px">[courriel]</a>
-    </div>
+    <form name="contact" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="bot-field" style="margin:38px auto 0;max-width:620px;display:grid;gap:18px;text-align:left">
+      <input type="hidden" name="form-name" value="contact">
+      <p style="display:none"><label>Ne pas remplir : <input name="bot-field"></label></p>
+      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Nom complet *<input type="text" name="nom" required autocomplete="name" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
+      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Courriel *<input type="email" name="courriel" required autocomplete="email" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
+      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Téléphone<input type="tel" name="telephone" autocomplete="tel" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
+      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Entreprise<input type="text" name="entreprise" autocomplete="organization" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
+      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Sujet
+        <select name="sujet" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px">
+          <option value="Premier échange exploratoire">Premier échange exploratoire (30 min)</option>
+          <option value="Diagnostic Express">Diagnostic Express</option>
+          <option value="Diagnostic IMAP-360">Diagnostic stratégique IMAP-360</option>
+          <option value="Autre">Autre</option>
+        </select>
+      </label>
+      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Message *<textarea name="message" required minlength="10" rows="5" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px;resize:vertical"></textarea></label>
+      <label style="display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;color:#D5DCF7"><input type="checkbox" name="consentement" required style="margin-top:3px;width:18px;height:18px;flex:none">J'accepte qu'Orchestris utilise ces renseignements uniquement pour répondre à ma demande.</label>
+      <button class="btn-light" type="submit" style="min-height:56px;padding:0 34px;border:0;border-radius:999px;background:#FFFFFF;color:#1E2761;font:inherit;font-weight:600;font-size:17px;cursor:pointer">Réserver un échange</button>
+    </form>
+    <p style="margin:22px 0 0;font-size:16px;color:#D5DCF7">Vous préférez nous appeler ? <a href="tel:+15146387132" style="color:#FFFFFF;font-weight:600">(514) 638-7132</a></p>
   </div>
 </section>
 
@@ -376,7 +392,7 @@ details[open] .chev{transform:rotate(180deg)}
       </div>
       <div style="flex:0 1 240px;min-width:0">
         <p style="margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#FFFFFF">Contact</p>
-        <p style="margin:0;font-size:16px;line-height:1.8">Montréal, Québec<br>[courriel]<br>(514) 638-7132</p>
+        <p style="margin:0;font-size:16px;line-height:1.8">Montréal, Québec<br><a href="tel:+15146387132" style="color:inherit;text-decoration:none">(514) 638-7132</a></p>
       </div>
     </div>
     <div style="margin-top:48px;padding-top:24px;border-top:1px solid #2A3370;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px">
