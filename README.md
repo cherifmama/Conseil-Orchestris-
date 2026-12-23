@@ -1,4 +1,13 @@
-# API Orchestris inc.
+# Orchestris inc.
+
+- `site/` : site public bilingue (statique), publié par Netlify à chaque envoi sur `main` (réglages dans `netlify.toml`).
+- `src/` : API Python facultative. Le site n'en dépend pas : son formulaire passe par Netlify Forms.
+
+Le formulaire exige que la détection des formulaires soit activée dans Netlify, puis un redéploiement.
+Après le branchement du domaine, redéployer pour mettre à jour l'adresse dans les balises et le plan du site.
+Politique de confidentialité : supprimer de Netlify Forms les demandes de plus de 24 mois.
+
+## API (facultative)
 
 Back-end Python du site : reçoit les demandes d'échange (formulaire de contact), les valide,
 les stocke et prévient Orchestris par courriel.
@@ -43,6 +52,5 @@ Mettre `TRUST_PROXY=true` seulement derrière le proxy de l'hébergeur.
 Le champ `website` doit rester vide et caché dans le formulaire (piège anti-robots).
 
 ## À faire avant la production
-- Publier une politique de confidentialité et nommer le responsable de la protection des renseignements personnels (Loi 25).
 - Passer à PostgreSQL si le volume dépasse quelques centaines de demandes par mois.
 - Le limiteur de débit est en mémoire : avec plusieurs instances, utiliser Redis.

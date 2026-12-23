@@ -3,9 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Orchestris inc. — Accueil</title>
-<meta name="description" content="Orchestris inc. : diagnostic des opérations et automatisation par l'IA pour les PME du Québec.">
+<title>Orchestris | Conseil en IA et en opérations pour les PME du Québec</title>
+<meta name="description" content="Orchestris analyse vos processus et vos données, puis automatise ce qui compte avec l'IA. Premier échange de 30 minutes sans frais.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1E2761">
+<link rel="canonical" href="__SITE_URL__/">
+<link rel="alternate" hreflang="fr-CA" href="__SITE_URL__/">
+<link rel="alternate" hreflang="en-CA" href="__SITE_URL__/en/">
+<link rel="alternate" hreflang="x-default" href="__SITE_URL__/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orchestris">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:title" content="Orchestris | Conseil en IA et en opérations pour les PME du Québec">
+<meta property="og:description" content="Orchestris analyse vos processus et vos données, puis automatise ce qui compte avec l'IA. Premier échange de 30 minutes sans frais.">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/images/partage-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
 <style>
 body{margin:0}
@@ -18,11 +36,35 @@ details[open] .chev{transform:rotate(180deg)}
 .btn-primary:hover{background:#2E47C4 !important;color:#FFFFFF !important}
 .btn-light:hover{background:#E3E9FF !important;color:#1E2761 !important}
 .nav-link:hover{color:#3E5AE8 !important}
+html{scroll-behavior:smooth}
+section>div>div>div{box-sizing:border-box}
+.skip{position:absolute;left:-9999px;top:0;z-index:10;background:#FFFFFF;color:#1E2761;padding:14px 20px;font-weight:600}
+.skip:focus{left:12px;top:12px}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #8EA2F5;outline-offset:3px}
+#contact a:hover{color:#B8C9FF !important}
+footer a:hover{color:#FFFFFF !important}
+.menu-btn{display:none}
+@media (max-width:1000px){
+  .js .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1.5px solid #C9D2F2;border-radius:12px;background:#FFFFFF;color:#1E2761;cursor:pointer;padding:0}
+  .js #menu{display:none !important}
+  .js #menu.open{display:flex !important;order:3;width:100%;flex-direction:column;align-items:stretch !important;border-top:1px solid #E3E7F2;padding-top:8px}
+}
+@media (max-width:700px){
+  header>div{padding:12px 20px !important}
+  section>div:not([aria-hidden]),footer>div{padding:64px 20px !important}
+  footer>div{padding-bottom:32px !important}
+  .head-cta{display:none !important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chev{transition:none}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Orchestris inc.","url":"__SITE_URL__/","image":"__SITE_URL__/images/partage-fr.png","telephone":"+1-514-638-7132","address":{"@type":"PostalAddress","addressLocality":"Montréal","addressRegion":"QC","addressCountry":"CA"},"areaServed":"Québec","availableLanguage":["fr","en"]}
+</script>
 
 </head>
 <body>
-
+<a class="skip" href="#contenu">Aller au contenu</a>
 
 <div style="width:100%;font-family:'Figtree',system-ui,sans-serif;color:#2A3156;background:#FFFFFF;display:flex;flex-direction:column">
 
@@ -38,7 +80,7 @@ details[open] .chev{transform:rotate(180deg)}
       </svg>
       <span style="font-family:'Newsreader',Georgia,serif;font-size:28px;font-weight:600;letter-spacing:-0.01em">Orchestris</span>
     </a>
-    <nav aria-label="Navigation principale" style="display:flex;flex-wrap:wrap;align-items:center;gap:0 30px">
+    <nav id="menu" aria-label="Navigation principale" style="display:flex;flex-wrap:wrap;align-items:center;gap:0 30px">
       <a class="nav-link" href="#approche" style="display:inline-flex;align-items:center;min-height:44px;color:#2A3156;text-decoration:none;font-weight:500;font-size:16px">Approche</a>
       <a class="nav-link" href="#offre" style="display:inline-flex;align-items:center;min-height:44px;color:#2A3156;text-decoration:none;font-weight:500;font-size:16px">Offre de service</a>
       <a class="nav-link" href="#imap" style="display:inline-flex;align-items:center;min-height:44px;color:#2A3156;text-decoration:none;font-weight:500;font-size:16px">IMAP-360</a>
@@ -46,12 +88,14 @@ details[open] .chev{transform:rotate(180deg)}
       <a class="nav-link" href="#faq" style="display:inline-flex;align-items:center;min-height:44px;color:#2A3156;text-decoration:none;font-weight:500;font-size:16px">Questions</a>
     </nav>
     <div style="display:flex;align-items:center;gap:20px">
-      <a class="nav-link" href="#" aria-label="Switch to English" style="display:inline-flex;align-items:center;min-height:44px;color:#2A3156;text-decoration:none;font-weight:600;font-size:14px;letter-spacing:0.06em">EN</a>
-      <a class="btn-primary" href="#contact" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:#3E5AE8;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:15px">Échange gratuit · 30 min</a>
+      <a class="nav-link" href="/en/" lang="en" hreflang="en" aria-label="EN – English version" style="display:inline-flex;align-items:center;min-height:44px;color:#2A3156;text-decoration:none;font-weight:600;font-size:14px;letter-spacing:0.06em">EN</a>
+      <a class="btn-primary head-cta" href="#contact" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:#3E5AE8;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:15px">Échange gratuit · 30 min</a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </header>
 
+<main id="contenu">
 <!-- ============ HÉROS ============ -->
 <section id="top" style="position:relative;overflow:hidden;background:#1E2761;color:#FFFFFF">
   <div aria-hidden="true" style="position:absolute;top:-220px;right:-160px;width:620px;height:620px;border-radius:50%;background:#28316E"></div>
@@ -88,13 +132,12 @@ details[open] .chev{transform:rotate(180deg)}
             <span>On vous dit franchement si un diagnostic est pertinent.</span>
           </li>
         </ul>
-        <a class="btn-primary" href="#contact" style="margin-top:28px;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:#3E5AE8;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px">Choisir un moment</a>
+        <a class="btn-primary" href="#contact" style="margin-top:28px;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:#3E5AE8;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px">Réserver mon échange</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ CERTIFICATIONS ============ -->
 <!-- ============ APPROCHE ============ -->
 <section id="approche" style="background:#FFFFFF">
   <div style="max-width:1200px;margin:0 auto;padding:104px 32px 96px;box-sizing:border-box">
@@ -248,21 +291,21 @@ details[open] .chev{transform:rotate(180deg)}
     <div style="margin-top:52px;display:flex;flex-wrap:wrap;gap:24px">
 
       <div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border-radius:20px;padding:34px 32px 36px">
-        <img src="images/cherif-mama.jpg" alt="Portrait de Cherif MAMA" width="128" height="128" loading="lazy" style="display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 20%;background:#E3E7F2">
+        <img src="/images/cherif-mama.jpg" alt="Portrait de Cherif MAMA" width="128" height="128" loading="lazy" style="display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 20%;background:#E3E7F2">
         <h3 style="margin:26px 0 0;font-family:'Newsreader',Georgia,serif;font-size:28px;font-weight:600;color:#1E2761">Cherif MAMA</h3>
         <p style="margin:6px 0 0;font-size:15px;font-weight:700;color:#3E5AE8">Partner, AI &amp; Strategy Transformation</p>
         <p style="margin:14px 0 0;font-size:16px;line-height:1.55;color:#3A4166">Stratégie et transformation par l'IA.</p>
       </div>
 
       <div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border-radius:20px;padding:34px 32px 36px">
-        <img src="images/mavinel-agossou.jpg" alt="Portrait de Mavinel AGOSSOU" width="128" height="128" loading="lazy" style="display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 20%;background:#E3E7F2">
+        <img src="/images/mavinel-agossou.jpg" alt="Portrait de Mavinel AGOSSOU" width="128" height="128" loading="lazy" style="display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 20%;background:#E3E7F2">
         <h3 style="margin:26px 0 0;font-family:'Newsreader',Georgia,serif;font-size:28px;font-weight:600;color:#1E2761">Mavinel AGOSSOU</h3>
         <p style="margin:6px 0 0;font-size:15px;font-weight:700;color:#3E5AE8">Partner, Process &amp; Operations Transformation</p>
         <p style="margin:14px 0 0;font-size:16px;line-height:1.55;color:#3A4166">Expertise du fonctionnement des PME, analyse de processus, IA et données.</p>
       </div>
 
       <div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#FFFFFF;border-radius:20px;padding:34px 32px 36px">
-        <img src="images/riyad-hazoume.jpg" alt="Portrait de Riyad HAZOUME" width="128" height="128" loading="lazy" style="display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 20%;background:#E3E7F2">
+        <img src="/images/riyad-hazoume.jpg" alt="Portrait de Riyad HAZOUME" width="128" height="128" loading="lazy" style="display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 20%;background:#E3E7F2">
         <h3 style="margin:26px 0 0;font-family:'Newsreader',Georgia,serif;font-size:28px;font-weight:600;color:#1E2761">Riyad HAZOUME</h3>
         <p style="margin:6px 0 0;font-size:15px;font-weight:700;color:#3E5AE8">Partner, Data &amp; Performance Transformation</p>
         <p style="margin:14px 0 0;font-size:16px;line-height:1.55;color:#3A4166">Analyse d'affaires et de données.</p>
@@ -280,15 +323,6 @@ details[open] .chev{transform:rotate(180deg)}
     <div style="margin-top:48px;display:flex;flex-wrap:wrap;gap:24px">
 <div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#F4F6FB;border-radius:20px;padding:32px 30px 34px"><h3 style="margin:0;font-family:'Newsreader',Georgia,serif;font-size:26px;font-weight:600;color:#1E2761">Cherif MAMA</h3><ul style="margin:20px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px"><li style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#2A3156"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><span>Microsoft Certified : AI Transformation Leader</span></li><li style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#2A3156"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><span>Professional Scrum Master (PSM)</span></li></ul></div><div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#F4F6FB;border-radius:20px;padding:32px 30px 34px"><h3 style="margin:0;font-family:'Newsreader',Georgia,serif;font-size:26px;font-weight:600;color:#1E2761">Mavinel AGOSSOU</h3><ul style="margin:20px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px"><li style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#2A3156"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><span>MBA en finance (RIS)</span></li><li style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#2A3156"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><span>Certification en investissement responsable</span></li></ul></div><div style="flex:1 1 300px;min-width:0;box-sizing:border-box;background:#F4F6FB;border-radius:20px;padding:32px 30px 34px"><h3 style="margin:0;font-family:'Newsreader',Georgia,serif;font-size:26px;font-weight:600;color:#1E2761">Riyad HAZOUME</h3><ul style="margin:20px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px"><li style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#2A3156"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><span>Power BI Data Analyst Associate</span></li><li style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#2A3156"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><span>SQL Associate</span></li></ul></div>
     </div>
-  </div>
-</section>
-
-<!-- ============ TÉMOIGNAGE ============ -->
-<section id="temoignages" style="background:#FFFFFF">
-  <div style="max-width:900px;margin:0 auto;padding:96px 32px;box-sizing:border-box;text-align:center">
-    <p style="margin:0 0 22px;font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#3E5AE8">Ce que disent nos clients</p>
-    <blockquote style="margin:0;font-family:'Newsreader',Georgia,serif;font-size:clamp(26px,3.2vw,36px);font-weight:500;line-height:1.3;color:#1E2761">« Orchestris nous a aidés à voir clairement où notre temps se perdait et quelles tâches répétitives automatiser. Une approche concrète, sans jargon, qui nous a donné un plan d'action simple à suivre. »</blockquote>
-    <p style="margin:26px 0 0;font-size:16px;color:#4A5378">Studio CLM Art</p>
   </div>
 </section>
 
@@ -342,11 +376,13 @@ details[open] .chev{transform:rotate(180deg)}
   <div style="position:relative;max-width:900px;margin:0 auto;padding:104px 32px 108px;box-sizing:border-box;text-align:center">
     <h2 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(36px,5vw,58px);line-height:1.06;letter-spacing:-0.02em">Discutons de vos opérations</h2>
     <p style="margin:22px auto 0;max-width:560px;font-size:20px;line-height:1.55;color:#D5DCF7">Premier échange exploratoire — 30 minutes, sans frais. Sans engagement, sans jargon.</p>
-    <form name="contact" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="bot-field" style="margin:38px auto 0;max-width:620px;display:grid;gap:18px;text-align:left">
+    <form name="contact" method="POST" action="/merci" data-netlify="true" netlify-honeypot="bot-field" style="margin:38px auto 0;max-width:620px;display:grid;gap:18px;text-align:left">
       <input type="hidden" name="form-name" value="contact">
+      <input type="hidden" name="subject" value="Nouvelle demande du site Orchestris (%{submissionId})">
+      <input type="hidden" name="langue" value="français">
       <p style="display:none"><label>Ne pas remplir : <input name="bot-field"></label></p>
       <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Nom complet *<input type="text" name="nom" required autocomplete="name" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
-      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Courriel *<input type="email" name="courriel" required autocomplete="email" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
+      <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Courriel *<input type="email" name="email" required autocomplete="email" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
       <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Téléphone<input type="tel" name="telephone" autocomplete="tel" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
       <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Entreprise<input type="text" name="entreprise" autocomplete="organization" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px"></label>
       <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Sujet
@@ -354,16 +390,21 @@ details[open] .chev{transform:rotate(180deg)}
           <option value="Premier échange exploratoire">Premier échange exploratoire (30 min)</option>
           <option value="Diagnostic Express">Diagnostic Express</option>
           <option value="Diagnostic IMAP-360">Diagnostic stratégique IMAP-360</option>
+          <option value="Sprint d'implantation">Sprint d'implantation</option>
+          <option value="Programme de transformation">Programme de transformation</option>
+          <option value="Optimisation continue">Optimisation continue</option>
           <option value="Autre">Autre</option>
         </select>
       </label>
       <label style="display:block;text-align:left;font-weight:600;font-size:15px;color:#D5DCF7">Message *<textarea name="message" required minlength="10" rows="5" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:14px 16px;border-radius:12px;border:1.5px solid #8EA2F5;background:#FFFFFF;color:#141B4D;font:inherit;font-size:16px;resize:vertical"></textarea></label>
-      <label style="display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;color:#D5DCF7"><input type="checkbox" name="consentement" required style="margin-top:3px;width:18px;height:18px;flex:none">J'accepte qu'Orchestris utilise ces renseignements uniquement pour répondre à ma demande.</label>
+      <label style="display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;color:#D5DCF7"><input type="checkbox" name="consentement" value="oui" required style="margin-top:3px;width:18px;height:18px;flex:none"><span>J'accepte qu'Orchestris utilise ces renseignements uniquement pour répondre à ma demande, selon la <a href="/confidentialite" style="color:#FFFFFF">politique de confidentialité</a>.</span></label>
       <button class="btn-light" type="submit" style="min-height:56px;padding:0 34px;border:0;border-radius:999px;background:#FFFFFF;color:#1E2761;font:inherit;font-weight:600;font-size:17px;cursor:pointer">Réserver un échange</button>
     </form>
     <p style="margin:22px 0 0;font-size:16px;color:#D5DCF7">Vous préférez nous appeler ? <a href="tel:+15146387132" style="color:#FFFFFF;font-weight:600">(514) 638-7132</a></p>
   </div>
 </section>
+
+</main>
 
 <!-- ============ PIED DE PAGE ============ -->
 <footer style="background:#141B4D;color:#C9D2F2">
@@ -397,12 +438,23 @@ details[open] .chev{transform:rotate(180deg)}
     </div>
     <div style="margin-top:48px;padding-top:24px;border-top:1px solid #2A3370;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px">
       <p style="margin:0;font-size:14px">© 2026 Orchestris inc. Tous droits réservés.</p>
-      <a href="#" style="display:inline-flex;align-items:center;min-height:32px;color:#C9D2F2;font-size:14px">Conditions d'utilisation</a>
+      <div style="display:flex;flex-wrap:wrap;gap:4px 24px">
+        <a class="foot" href="/confidentialite" style="display:inline-flex;align-items:center;min-height:32px;color:#C9D2F2;font-size:14px">Politique de confidentialité</a>
+        <a class="foot" href="/conditions" style="display:inline-flex;align-items:center;min-height:32px;color:#C9D2F2;font-size:14px">Conditions d'utilisation</a>
+      </div>
     </div>
   </div>
 </footer>
 
 </div>
 
+<script>
+(function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(){set(!m.classList.contains('open'))});
+m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open')){set(false);b.focus()}});
+})();
+</script>
 </body>
 </html>
