@@ -5,7 +5,7 @@
 
 Deux formulaires distincts, un par langue : `contact` et `contact-en` (noms différents, sinon la page de remerciement s'affiche dans la mauvaise langue).
 Ils exigent que la détection des formulaires soit activée dans Netlify, puis un redéploiement.
-Après le branchement du domaine, redéployer pour mettre à jour l'adresse dans les balises et le plan du site.
+L'adresse serviceorchestris.com est inscrite directement dans les balises et le plan du site.
 Politique de confidentialité : supprimer de Netlify Forms les demandes de plus de 24 mois.
 
 ## API (facultative)
