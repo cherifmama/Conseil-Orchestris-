@@ -1,15 +1,21 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
-# Le site est statique. La commande remplace seulement __SITE_URL__ par l'adresse
-# principale du projet : au branchement du domaine, il suffit de redéployer.
+# Site statique : aucune compilation. Les en-têtes de sécurité sont dans site/_headers.
 [build]
   publish = "site"
-  command = "find site -type f \\( -name '*.html' -o -name '*.xml' -o -name '*.txt' \\) -exec sed -i \"s|__SITE_URL__|${URL}|g\" {} +"
 
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Content-Type-Options = "nosniff"
-    X-Frame-Options = "SAMEORIGIN"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+# Adresses de la version précédente du site
+[[redirects]]
+  from = "/confidentialite"
+  to = "/politique-confidentialite"
+  status = 301
+
+[[redirects]]
+  from = "/en/privacy"
+  to = "/en/privacy-policy"
+  status = 301
+
+[[redirects]]
+  from = "/en/thanks"
+  to = "/en/thank-you/"
+  status = 301
