@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>__SITE_URL__/</loc></url>
-  <url><loc>__SITE_URL__/en/</loc></url>
-  <url><loc>__SITE_URL__/confidentialite</loc></url>
-  <url><loc>__SITE_URL__/en/privacy</loc></url>
-  <url><loc>__SITE_URL__/conditions</loc></url>
-  <url><loc>__SITE_URL__/en/terms</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://serviceorchestris.com/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://serviceorchestris.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://serviceorchestris.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://serviceorchestris.com/"/></url>
+<url><loc>https://serviceorchestris.com/en/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://serviceorchestris.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://serviceorchestris.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://serviceorchestris.com/"/></url>
+<url><loc>https://serviceorchestris.com/politique-confidentialite.html</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://serviceorchestris.com/politique-confidentialite.html"/><xhtml:link rel="alternate" hreflang="en" href="https://serviceorchestris.com/en/privacy-policy.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://serviceorchestris.com/politique-confidentialite.html"/></url>
+<url><loc>https://serviceorchestris.com/en/privacy-policy.html</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://serviceorchestris.com/politique-confidentialite.html"/><xhtml:link rel="alternate" hreflang="en" href="https://serviceorchestris.com/en/privacy-policy.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://serviceorchestris.com/politique-confidentialite.html"/></url>
 </urlset>
